@@ -52,7 +52,9 @@ Microsoft Office instalado; todo lo demás funciona sin él.
 | ✍️ **Rellenar y firmar** | Llena formularios, escribe donde quieras y pon tu firma (dibujada o escrita) |
 | 🔎 **Reconocer texto (OCR)** | Vuelve buscables y copiables los documentos escaneados, sin internet |
 | 🎧 **Leer en voz alta** | Con las voces de Windows, resaltando la frase que va leyendo |
-| 🖨️ **Imprimir** | Vista previa, impresora, copias, páginas, papel, ajuste, color y doble cara |
+| ✏️ **Editar PDF** | Cambia el texto que ya trae el documento, agrega texto o imágenes y tapa lo que no quieras mostrar |
+| 📝 **Preparar formulario** | Convierte las líneas y casillas de un documento en campos rellenables |
+| 🖨️ **Imprimir** | Vista previa, cualquier impresora de Windows, copias, páginas, todos los tamaños de papel de la impresora, ajuste, color y doble cara |
 | ➕ **Crear PDF** | Desde imágenes, Word, Excel, texto o páginas web (o arrastrándolos a la ventana) |
 | 🧩 **Unir, separar y organizar** | Junta varios PDF, divide uno o extrae páginas; mueve, gira, duplica, borra o inserta |
 | 🔄 **Convertir** | A Word, Excel, PowerPoint, imágenes (JPG/PNG) o texto |
@@ -136,6 +138,7 @@ Abre un [issue](https://github.com/alessio034/pdf-lite-releases/issues) contando
 
 | Versión | Novedades |
 |---|---|
+| **1.2.7** | Editar PDF: cambiar texto existente, agregar texto e imágenes, tapar partes. Preparar formulario: convierte líneas y casillas en campos rellenables. Imprimir: muestra todas las impresoras de Windows y todos los tamaños de papel de cada impresora |
 | **1.2.6** | Ya no pregunta si quieres usar PDF Lite cuando ya es el programa predeterminado |
 | **1.2.5** | Diseño nuevo con íconos propios. Imprimir con vista previa, impresora, copias, papel, color y doble cara |
 | **1.2.4** | Imprimir (Ctrl+P). Comentarios como en Adobe: menú al seleccionar texto, notas adhesivas y formas, guardados como comentarios reales |
