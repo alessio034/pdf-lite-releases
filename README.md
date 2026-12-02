@@ -49,7 +49,7 @@ Microsoft Office instalado; todo lo demás funciona sin él.
 |---|---|
 | 📖 **Leer** | Pestañas, miniaturas, zoom, girar, buscar texto, modo oscuro |
 | 💬 **Comentar** | Resaltar, subrayar, tachar, notas adhesivas, cuadros de texto, dibujo libre, rectángulos, círculos y flechas. Se guardan como comentarios reales del PDF (se ven en Adobe) |
-| ✍️ **Rellenar y firmar** | Llena formularios, escribe donde quieras y pon tu firma (dibujada o escrita) |
+| ✍️ **Rellenar y firmar** | Llena formularios (con calendario en los campos de fecha), escribe donde quieras y pon tu firma (dibujada o escrita) |
 | 🔎 **Reconocer texto (OCR)** | Vuelve buscables y copiables los documentos escaneados, sin internet |
 | 🎧 **Leer en voz alta** | Con las voces de Windows, resaltando la frase que va leyendo |
 | ✏️ **Editar PDF** | Cambia el texto que ya trae el documento, agrega texto o imágenes y tapa lo que no quieras mostrar |
@@ -138,6 +138,7 @@ Abre un [issue](https://github.com/alessio034/pdf-lite-releases/issues) contando
 
 | Versión | Novedades |
 |---|---|
+| **1.2.8** | Formularios: los campos de fecha tienen un botón 📅 para elegir la fecha en un calendario |
 | **1.2.7** | Editar PDF: cambiar texto existente, agregar texto e imágenes, tapar partes. Preparar formulario: convierte líneas y casillas en campos rellenables. Imprimir: muestra todas las impresoras de Windows y todos los tamaños de papel de cada impresora |
 | **1.2.6** | Ya no pregunta si quieres usar PDF Lite cuando ya es el programa predeterminado |
 | **1.2.5** | Diseño nuevo con íconos propios. Imprimir con vista previa, impresora, copias, papel, color y doble cara |
