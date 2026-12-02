@@ -53,7 +53,7 @@ Microsoft Office instalado; todo lo demás funciona sin él.
 | 🔎 **Reconocer texto (OCR)** | Vuelve buscables y copiables los documentos escaneados, sin internet |
 | 🎧 **Leer en voz alta** | Con las voces de Windows, resaltando la frase que va leyendo |
 | ✏️ **Editar PDF** | Cambia el texto que ya trae el documento, agrega texto o imágenes y tapa lo que no quieras mostrar |
-| 📝 **Preparar formulario** | Convierte las líneas y casillas de un documento en campos rellenables |
+| 📝 **Preparar formulario** | Crea un PDF rellenable: campos de texto, fecha (con calendario), casillas, opciones y listas. También detecta solo las líneas y casillas del documento |
 | 🖨️ **Imprimir** | Vista previa, cualquier impresora de Windows, copias, páginas, todos los tamaños de papel de la impresora, ajuste, color y doble cara |
 | ➕ **Crear PDF** | Desde imágenes, Word, Excel, texto o páginas web (o arrastrándolos a la ventana) |
 | 🧩 **Unir, separar y organizar** | Junta varios PDF, divide uno o extrae páginas; mueve, gira, duplica, borra o inserta |
@@ -138,6 +138,7 @@ Abre un [issue](https://github.com/alessio034/pdf-lite-releases/issues) contando
 
 | Versión | Novedades |
 |---|---|
+| **1.2.9** | Preparar formulario: nuevo campo de fecha con calendario (también lo crea "Detectar campos" cuando dice "Fecha"). Arreglado: el doble clic en un campo vuelve a abrir su nombre y opciones |
 | **1.2.8** | Formularios: los campos de fecha tienen un botón 📅 para elegir la fecha en un calendario |
 | **1.2.7** | Editar PDF: cambiar texto existente, agregar texto e imágenes, tapar partes. Preparar formulario: convierte líneas y casillas en campos rellenables. Imprimir: muestra todas las impresoras de Windows y todos los tamaños de papel de cada impresora |
 | **1.2.6** | Ya no pregunta si quieres usar PDF Lite cuando ya es el programa predeterminado |
